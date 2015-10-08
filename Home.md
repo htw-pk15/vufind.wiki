@@ -1,0 +1,7 @@
+Wir arbeiten im PK zwar mit einer virtuellen Maschine, auf der die benötigte Software bereits installiert und konfiguriert ist. Dennoch möchten wir aufzeigen, wie ggf. auf Basis von Ubuntu Vufind bzw. eine lokale Instanz von Swissbib installiert werden kann. Daneben finden sie im Wiki Anleitungen und Beschreibungen zu weiterer, für den PK relevanter Software.
+
+Für eine lokale, lauffähige Instanz von Swissbib sind einige Grundvoraussetzung zu erfüllen. Ansonsten sind momentan zwei Installationen notwendig:
+1. lokale Installation (über ein Deployment-Skript)
+2. Klonen dieses Respositories und Modifikation einiger Ordner und Dateien
+
+Informationen zur Konfiguration von PhpStorm und Elasticsearch finden Sie auf den entsprechenden Unterseiten
