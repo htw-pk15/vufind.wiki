@@ -1,6 +1,6 @@
 Um Swissbib lokal nutzen zu können, ist zunächst eine Basis-Installation erforderlich. Dies kann mittels einem von der UB Basel erstellten Deployment-Skript durchgeführt werden.
 
-Zuvor müssen allerdings noch eine Vorarbeiten gemacht werden:
+Zuvor müssen allerdings noch eine Vorarbeiten gemacht werden:  
 1. Installation weiterer PHP-Module (sudo aptitude install php5-dev php-pear php5-json php5-mcrypt php5-xsl php5-intl php5-gd php5-gd php-codesniffer)  
 2. Installation des default Java JDK (sudo aptitude -y install default-jdk)  
 3. Anlegen eines fixen Verzeichnisses für Vufind und Rechtevergabe (der Pfad wird für das Deployment-Skript benötigt) (cd /usr/local; mkdir vufind; cd vufind; mkdir httpd; chown user:usergroup /usr/local/vufind/httpd; chmod 777 /usr/local/vufind/httpd)
