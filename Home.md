@@ -2,7 +2,7 @@ Wir arbeiten im PK zwar mit einer virtuellen Maschine, auf der die benötigte So
 
 Für eine lokale, lauffähige Instanz von Swissbib sind einige [Grundvoraussetzungen](https://github.com/htw-pk15/vufind/wiki/Grundvoraussetzungen) zu erfüllen. Ansonsten sind momentan zwei Installationen notwendig:
 
-1. lokale Installation (über ein Deployment-Skript)
-2. Klonen dieses Respositories und Modifikation einiger Ordner und Dateien
+1. [lokale Installation](https://github.com/htw-pk15/vufind/wiki/Lokale-Basis-Installation) (über ein Deployment-Skript)
+2. [Anpassung Basis-Installation](https://github.com/htw-pk15/vufind/wiki/Anpassung-Basis-Installation) und Modifikation einiger Ordner und Dateien
 
-Informationen zur Konfiguration von PhpStorm und Elasticsearch finden Sie auf den entsprechenden Unterseiten
+Informationen zur Konfiguration von [PhpStorm](https://github.com/htw-pk15/vufind/wiki/PhpStorm) und [Elasticsearch](https://github.com/htw-pk15/vufind/wiki/Elasticsearch) finden Sie auf den entsprechenden Unterseiten
