@@ -1,1 +1,3 @@
-lorem ipsum solem
+Im Rahmen des Projektkurses arbeiten wir mit der IDE PhpStorm. Auf der virtuellen Maschine die für die Kursteilnehmer/-innen vorbereitet wurde ist in PhpStorm bereits ein Projekt vorbereitet, welches den Zugriff sowie die Bearbeitung des Quellcodes von linked.swissbib bzw. Vufind ermöglicht.
+
+Für die Einrichtung des Projekts wurde die Option "Create new project from existing files" genutzt. Im nächsten Dialog ist die Option "Source files are in a local directory, no Web server is yet configured" auszuwählen. Als Projektverzeichnis wird der Pfad /usr/local/vufind genutzt (in der Filestruktur diesen Ordner markieren und anschliessend über die Schaltfläche "Project Root" bestätigen und mit "Finish" den Prozess abschliessen). 
