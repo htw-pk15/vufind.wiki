@@ -1,4 +1,4 @@
-Um eine lokale Instanz von Swissbib zu erhalten, die die im Rahmen des Projekts linked.swissbib.ch erstellten Module enthält muss die Basisinstallation angepasst werden.
+Um eine lokale Instanz von Swissbib zu erhalten, die die im Rahmen des Projekts linked.swissbib.ch erstellten Module enthält, muss die Basisinstallation angepasst werden.
 
 Hierfür sollte vorab der eben verwendete Installationsordner gesichert werden (z.B. mit cd /usr/local/vufind in das Verzeichnis wechseln und dann den Ordner umbenennen: sudo mv httpd /usr/local/vufind/httpd-old).
 
