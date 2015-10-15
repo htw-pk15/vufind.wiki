@@ -5,4 +5,4 @@ Für eine lokale, lauffähige Instanz von Swissbib sind einige [Grundvoraussetzu
 1. [lokale Installation](https://github.com/htw-pk15/vufind/wiki/Lokale-Basis-Installation) (über ein Deployment-Skript)
 2. [Anpassung Basis-Installation](https://github.com/htw-pk15/vufind/wiki/Anpassung-Basis-Installation) und Modifikation einiger Ordner und Dateien
 
-Informationen zur Konfiguration von [PhpStorm](https://github.com/htw-pk15/vufind/wiki/PhpStorm) und [Elasticsearch](https://github.com/htw-pk15/vufind/wiki/Elasticsearch) finden Sie auf den entsprechenden Unterseiten
+Informationen zur Konfiguration von [PhpStorm](https://github.com/htw-pk15/vufind/wiki/PhpStorm) und [Elasticsearch](https://github.com/htw-pk15/vufind/wiki/Elasticsearch) finden Sie auf den entsprechenden Unterseiten.
