@@ -9,7 +9,7 @@ Anschliessend kann das Repository für die lokale Installation geklont und das D
 * git clone https://github.com/swissbib/setupLocalSwissbib.git /usr/local/vufind/httpd
 * In das Verzeichnis /usr/local/vufind/httpd/bin wechseln und dort das Deployment-Skript ausführen (./deploy.local.vf.swissbib.instances.sh)
 * Anlegen eines symbolischen Links in /etc/apache2/conf-enabled (sudo ln -s /usr/local/vufind/httpd/local/httpd-swissbib.conf httpd-swissbib.conf)
-* Ausführen der MySQL-Skripte im Ordner /usr/local/vufind/httpd/bin (mysql --user=root -p < swissbib_vufind.sql; mysql --user=root -p < createAndGrantUser.sql
+* Ausführen der MySQL-Skripte im Ordner /usr/local/vufind/httpd/bin (mysql --user=root -p < swissbib_vufind.sql; mysql --user=root -p < createAndGrantUser.sql)
 * Neustart von Apache (sudo service apache2 restart)
 
 Wenn alles geklappt hat, kann unter http://localhost/sbrd die lokale Instanz von Swissbib aufgerufen werden.
