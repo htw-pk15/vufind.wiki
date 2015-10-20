@@ -49,5 +49,3 @@ Desweiteren gibt es am linken Rand des Debug-Menüs weitere hilfreiche Buttons:
 ### Variableninhalte anzeigen
 
 Interessiert man sich nun für Werte bestimmter Variablen, kann eine entsprechende Watch definiert werden. Dies geschieht in der rechten Hälfte des Debug-Windows. Es wird ein Variablenname angegeben und der Wert der entsprechenden Variable wird dann angezeigt.
-
-### Variableninhalte studieren
