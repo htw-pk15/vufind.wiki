@@ -3,7 +3,7 @@ Die URL zu den Coverbildern kann via [https://resources.swissbib.ch/Cover/Show?i
 Die swissbib-ID kann manuell bei swissbib.ch über die Volltitelanzeige eines Mediums in den MARC-Feldern (Tab „Felder“) abgerufen werden: Die ID befindet sich im MARC-Feld 001. Die ID steht ausserdem auch in der URL der Volltitelanzeige (z.B. [https://www.swissbib.ch/Record/**1611861446**](https://www.swissbib.ch/Record/1611861446)).  Alternativ kann via Rechtsklick auf das Coverbild das Kontextmenü aufgerufen und die URL für ein Coverbild mit „Grafikadresse speichern“ (je nach Browser auch „Bild-URL speichern“ o.ä.) zwischengespeichert werden.
  
 Diese swissbib-ID ist ebenfalls in den linked.swissbib-Datensätzen zu finden, und zwar als ID im type bibliographicResources in den Feldern
-* _id (z.B. _id: [http://data.swissbib.ch/resource/**1611861446**])
+* _id (z.B. _id: [http://data.swissbib.ch/resource/****1611861446****])
 * rdfs:isDefinedBy (z.B. rdfs:isDefinedBy: {@id: http://data.swissbib.ch/resource/**1611861446**/about})
 * bf:instanceOf (falls vorhanden) (z.B. bf:instanceOf: { @id: http://data.swissbib.ch/work/**1611861446 **}).
 
