@@ -1,0 +1,10 @@
+### URL für Coverbilder
+Die URL zu den Coverbildern kann via [https://resources.swissbib.ch/Cover/Show?isn=**XXX**&size=**ZZZ**](#) aufgerufen werden. **XXX** wird dabei durch die swissbib-ID ersetzt, während **ZZZ **durch eine Grössenangabe (small oder medium oder =arge) ersetzt wird (z.B. [https://resources.swissbib.ch/Cover/Show?isn=**1611861446**&size=**medium**](https://resources.swissbib.ch/Cover/Show?isn=1611861446&size=medium)).
+Die swissbib-ID kann manuell bei swissbib.ch über die Volltitelanzeige eines Mediums in den MARC-Feldern (Tab „Felder“) abgerufen werden: Die ID befindet sich im MARC-Feld 001. Die ID steht ausserdem auch in der URL der Volltitelanzeige (z.B. [https://www.swissbib.ch/Record/**1611861446**](https://www.swissbib.ch/Record/1611861446)).  Alternativ kann via Rechtsklick auf das Coverbild das Kontextmenü aufgerufen und die URL für ein Coverbild mit „Grafikadresse speichern“ (je nach Browser auch „Bild-URL speichern“ o.ä.) zwischengespeichert werden.
+ 
+Diese swissbib-ID ist ebenfalls in den linked.swissbib-Datensätzen zu finden, und zwar als ID im type bibliographicResources in den Felder
+* _id (z.B. _id: [http://data.swissbib.ch/resource/**1611861446**])
+* rdfs:isDefinedBy (z.B. rdfs:isDefinedBy: {@id: http://data.swissbib.ch/resource/**1611861446**/about})
+* bf:instanceOf (falls vorhanden) (z.B. bf:instanceOf: { @id: http://data.swissbib.ch/work/**1611861446 **}).
+
+Momentanes Problem: Die meisten Bilder sind nur in einer Grösse erhältlich (small oder medium oder large). In der Kurztitelanzeige auf der Trefferliste werden die Bilder automatisch als =small angezeigt, was dazu führt, dass einige Bilder nicht angezeigt werden („No  image“) – analog auf der Volltitelaufnahme aber mit =medium. => Antwort von Basel für eine mögliche Lösung für dieses Problem steht noch aus.
