@@ -1,7 +1,7 @@
 ## URL für Coverbilder
-Zurzeit werden die Coverbilder über die ISBN10 aufgerufen, früher geschah dies via swissbib-ID). 
+Zurzeit werden die Coverbilder über die [ISBN10](https://github.com/htw-pk15/vufind/wiki/Diverses#via-isbn10)aufgerufen, früher geschah dies via [swissbib-ID](https://github.com/htw-pk15/vufind/wiki/Diverses#via-swissbib-id-fr%C3%BChere-vorgehensweise)). 
 
-Die meisten Bilder sind nur in einer Grösse erhältlich (small oder medium oder large). In der Kurztitelanzeige auf der Trefferliste werden die Bilder automatisch als =small angezeigt, auf der Volltitelaufnahme als =medium. Dies führt dazu, dass einige Bilder nicht angezeigt werden („No  image“). Kann keine ISBN10 gefunden werden, wird je nach Mediantyp ein Media Icon angezeigt.
+Die meisten Bilder sind nur in einer Grösse erhältlich (small oder medium oder large). In der Kurztitelanzeige auf der Trefferliste werden die Bilder automatisch als =small angezeigt, auf der Volltitelaufnahme als =medium. Dies führt dazu, dass einige Bilder nicht angezeigt werden („No  image“). Kann keine ISBN10 gefunden werden, wird je nach Mediantyp ein [Media Icon](https://github.com/htw-pk15/vufind/wiki/Diverses#media-icons) angezeigt.
 
 ### Via ISBN10
 Die URL zu den Coverbildern kann via [https://resources.swissbib.ch/Cover/Show?isn=**XXX**&size=**ZZZ**](#) aufgerufen werden. **XXX** wird dabei durch die 10-stellige ISBN (ISBN10) ohne Leerzeichen oder Bindestriche ersetzt, während **ZZZ** durch eine Grössenangabe (small oder medium oder large) ersetzt wird (z.B. [https://resources.swissbib.ch/Cover/Show?isn=**290244463**&size=**medium**](https://resources.swissbib.ch/Cover/Show?isn=290244463&size=medium)).
