@@ -19,6 +19,12 @@ Diese swissbib-ID ist ebenfalls in den linked.swissbib-Datensätzen zu finden, u
 * bf:instanceOf (falls vorhanden) (z.B. bf:instanceOf: {@id: http://data.swissbib.ch/work/290244463}).
 
 ### Media Icons
-Die Media Icons von swissbib befinden sich in
+Die Media Icons von swissbib.ch befinden sich im Ordner
 
-/use/local/vufind/httpd/themes/sbvfrd/images/mediaicons
+    /use/local/vufind/httpd/themes/sbvfrd/images/mediaicons
+
+Der Medientyp in linked.swissbib.ch befindet sich im type bibliographicResources unter:
+"rdf:type": 
+{
+    "@id": "http://purl.org/ontology/bibo/Book"
+}
