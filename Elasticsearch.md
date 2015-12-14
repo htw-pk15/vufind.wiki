@@ -13,3 +13,29 @@ git clone https://github.com/linked-swissbib/utilities.git
 * Ausführen der Transformation/Indexierung – Wechsel in das Root-Verzeichnis von mfWorkflows (/usr/local/vufind/mfWorkflows) und dann den Befehl ./flux.sh /usr/local/vufind/mfWorkflows/src/main/resources/transformation/jsonld/transformation.flux verwenden  
 * Weitere Infos sind ggf. im [Swissbib-Wiki](http://www.swissbib.org/wiki/index.php?title=JSON-LD_workflow_in_Metafacture) zu finden. 
 
+# DSL
+
+## Begriffe
+
+- Queries: Suchabfragen bestehen aus einer oder mehreren Queries
+- Filter: Sind eine spezielle Art von Query (sie beziehen sich auf ein Feld und sind speziell performant)
+
+## Beispiele
+
+### Alles ausgeben
+
+Variante 1:
+```
+GET testsb/bibliographicResource/_search
+```
+
+Variante 2:
+```
+GET testsb/bibliographicResource/_search
+{
+    "query": {
+        "match_all": {}
+    }
+}
+```
+
