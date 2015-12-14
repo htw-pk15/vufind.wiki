@@ -39,3 +39,4 @@ GET testsb/bibliographicResource/_search
 }
 ```
 
+Quelle: http://okfnlabs.org/blog/2013/07/01/elasticsearch-query-tutorial.html
