@@ -2,7 +2,7 @@ Im Rahmen des Projekts linked.swissbib.ch wird die Suchmaschine Elasticsearch ([
 
 Im Index der lokalen Suchmaschine sind momentan bereits ca. 300'000 Datensätze von swissbib zu Testzwecken hinterlegt (Indexname testsb). Für das Monitoring der Suchmaschine kann bspw. das Plugin Marvel genutzt werden (lizenzpflichtig, jedoch für Entwicklungszwecke frei nutzbar). Auf der VM ist im Firefox ein Lesezeichen hinterlegt - http://localhost:9200/_plugin/marvel/sense/index.html. Marvel liefert Echtzeitinformationen zum belegten Speicherplatz, Prozessorbelastung, Anzahl der Dokumente in den Indizes usw.). Daneben können über die Komponente Sense bspw. Indizes erstellt und gelöscht werden sowie Abfragen im Datenbestand durchgeführt werden. Für Abfragen wird die queryDSL (Domain Specific Language) genutzt. Detaillierte Informationen hierzu sind unter [Elasticsearch: The Definitive Guide](https://www.elastic.co/guide/en/elasticsearch/guide/master/index.html) zu finden.
 
-**Erstellung Beispieldatensätze/Indexierung mit Elasticsearch**
+# Erstellung Beispieldatensätze/Indexierung mit Elasticsearch
 
 * Für Transformationen bzw. die Indexierung werden die drei Repositories mfWorkflows, swissbib-metafacture-commands und utilities benötigt (sind auf der VM bereits vorhanden unter /usr/localhost/vufind)  
 git clone https://github.com/linked-swissbib/mfWorkflows.git  
