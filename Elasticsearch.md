@@ -55,6 +55,7 @@ GET /testsb/person/_search
 }
 }
 }
+```
 
 ### Exakte Suche nach mehreren Autoren/Ressourcen etc. (mittels ID)
 ```
@@ -88,5 +89,6 @@ GET /testsb/person/_search
 }
 }
 }
+```
 
 **Achtung:** Hier können dennoch mehrere Resultate zurückgeliefert werden, da die Kombination von Vor- und Nachname im Gegensatz zur Personen-ID selbst nicht eindeutig ist (z.B. könnten im Index mehere Autoren mit dem Namen Max Meier enthalten sein).
