@@ -40,3 +40,53 @@ GET testsb/bibliographicResource/_search
 ```
 
 Quelle: http://okfnlabs.org/blog/2013/07/01/elasticsearch-query-tutorial.html
+
+### Exakte Suche nach einem bestimmten Autor/Werk etc. (mittels ID)
+```
+GET /testsb/person/_search
+{
+"query": {
+"filtered": {
+"filter": {
+"bool": {
+  "must": {"term": {"_id": "http://data.swissbib.ch/person/c7a1a5c2-903c-3524-a839-4e87fccbd7f1"}}
+}
+}
+}
+}
+}
+
+### Exakte Suche nach mehreren Autoren/Ressourcen etc. (mittels ID)
+```
+GET testsb/bibliographicResource/_search
+{
+    "query" : {
+        "filtered" : {
+            "filter" : {
+                "terms" : {
+                    "_id" : ["http://data.swissbib.ch/resource/009970630", 
+                    "http://data.swissbib.ch/resource/007402635"] 
+                }
+            }
+        }
+    }
+}
+
+
+### Exakte Suche nach mehreren Autoren/Ressourcen etc. (mittels ID)
+```
+GET /testsb/person/_search
+{
+"query": {
+"filtered": {
+"filter": {
+"bool": {
+  "must": {"term": {"foaf:lastName": "bolz"}},
+  "must": {"term": {"foaf:firstName": "reinhardt"}}
+}
+}
+}
+}
+}
+
+**Achtung:** Hier können dennoch mehrere Resultate zurückgeliefert werden, da die Kombination von Vor- und Nachname im Gegensatz zur Personen-ID selbst nicht eindeutig ist (z.B. könnten im Index mehere Autoren mit dem Namen Max Meier enthalten sein).
