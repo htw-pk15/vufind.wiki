@@ -72,7 +72,7 @@ GET testsb/bibliographicResource/_search
         }
     }
 }
-
+```
 
 ### Exakte Suche nach mehreren Autoren/Ressourcen etc. (mittels ID)
 ```
