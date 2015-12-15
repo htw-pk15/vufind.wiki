@@ -74,7 +74,7 @@ GET testsb/bibliographicResource/_search
 }
 ```
 
-### Exakte Suche nach mehreren Autoren/Ressourcen etc. (mittels ID)
+### Exakte Suche nach Autoren mittels Vor- und Nachname
 ```
 GET /testsb/person/_search
 {
