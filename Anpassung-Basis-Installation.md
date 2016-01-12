@@ -12,7 +12,7 @@ Anschliessend kann dieses Repository (htw-pk15/vufind) geklont und konfiguriert 
 * Anschliessend in das Verzeichnis `/usr/local/vufind/httpd/local` wechseln  
 * Dort wird ebenfalls ein Verzeichnis `log` angelegt (`mkdir log`). Anschliessend müssen die Zugriffsrechte für diesen und zwei weitere Ordner angepasst werden (`chmod 777 log cache languages`)  
 * Die Konfigurationsdatei (`/usr/local/vufind/httpd/local/httpd-swissbib.conf`) der Basisinstallation in das entsprechende Zielverzeichnis der neuen Installation kopieren  
-* In das Verzeichnis `/usr/local/vufind/httpd/cli` wechseln und dort diesen Befehl ausführen (`./createClassMapFiles.sh`)  
+* `cd /usr/local/vufind/httpd/cli; ./createClassMapFiles.sh`
 * In das Verzeichnis `/httpd/local/util` wechseln und dort diesen Befehl ausführen (`php cssBuilder.php`)
 * `sudo chown -R user:user /usr/local/vufind/httpd` (ggf. Berechtigungen auf eigenen User legen – wird für PHPStorm benötigt)  
 * Kopieren der Template-Datei `config.linked.template.ini` unter `/usr/local/vufind/httpd/local/config/vufind` (`sudo cp config.linked.template.ini config.ini`)  
