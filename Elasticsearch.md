@@ -92,3 +92,37 @@ GET /testsb/person/_search
 ```
 
 **Achtung:** Hier können dennoch mehrere Resultate zurückgeliefert werden, da die Kombination von Vor- und Nachname im Gegensatz zur Personen-ID selbst nicht eindeutig ist (z.B. könnten im Index mehere Autoren mit dem Namen Max Meier enthalten sein).
+
+# Abfragen mit curl machen
+
+## Einmalige Vorbereitungsschritte
+
+```bash
+sudo pip install colout
+alias ppj='python -m json.tool | native2ascii -encoding UTF-8 -reverse | colout -t json'
+```
+
+Quellen:
+- http://stackoverflow.com/a/1920585
+- https://stackoverflow.com/questions/352098/how-can-i-pretty-print-json#comment17494666_1920585
+- http://stackoverflow.com/a/8872702
+- https://stackoverflow.com/questions/352098/how-can-i-pretty-print-json#comment25596405_1920585
+
+## Abfrage durchführen
+
+```bash
+curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_msearch' -d '
+{"index":"testsb","type":"person"}
+{"query":{"multi_match":{"fields":["@id"],"type":["cross_fields"],"operator":["and"],"query":"http:\/\/data.swissbib.ch\/person\/825b0ab5-c490-38e8-af50-4ed444e87b44"}}}
+{"index":"testsb","type":"bibliographicResource"}
+{"query":{"multi_match":{"fields":["dct:contributor"],"type":["cross_fields"],"operator":["and"],"query":"http:\/\/data.swissbib.ch\/person\/825b0ab5-c490-38e8-af50-4ed444e87b44"}}}
+'
+```
+
+**Wichtig!** Das abschliessende Anführungszeichen `'` muss auf eine neue Zeile gesetzt werden, sonst wird die letzte Zeile der Abfrage ignoriert. (Symptome sind dann, dass eine unvollständige oder leere Antwort zurückgeliefert wird.)
+
+## Ausgabe verschönern
+
+Die Ausgabe kann verschönert dargestellt werden, indem folgendes an die curl-Abfrage angehängt wird:
+
+`| ppj` (dessen Inhalt wir weiter oben definiert haben)
