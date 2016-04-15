@@ -108,7 +108,26 @@ Quellen:
 - http://stackoverflow.com/a/8872702
 - https://stackoverflow.com/questions/352098/how-can-i-pretty-print-json#comment25596405_1920585
 
-## Abfrage durchführen
+## Abfragen durchführen (Beispiele)
+
+**Wichtig!** Das abschliessende Anführungszeichen `'` muss auf eine neue Zeile gesetzt werden, sonst wird die letzte Zeile der Abfrage ignoriert. (Symptome sind dann, dass eine unvollständige oder leere Antwort zurückgeliefert wird.)
+
+### Beliebige Treffermenge
+
+```bash
+curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_search' -d '
+{
+"query": {"match_all": {}}, "size": 100, "from": 10
+}
+'
+
+Bedeutung:
+- `size` : Anzahl zurückzugebende Treffer
+- `from` : Offset
+
+Quelle: https://www.elastic.co/guide/en/elasticsearch/reference/current/_introducing_the_query_language.html
+
+```
 
 ```bash
 curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_msearch' -d '
@@ -119,7 +138,6 @@ curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_msearch' -d '
 '
 ```
 
-**Wichtig!** Das abschliessende Anführungszeichen `'` muss auf eine neue Zeile gesetzt werden, sonst wird die letzte Zeile der Abfrage ignoriert. (Symptome sind dann, dass eine unvollständige oder leere Antwort zurückgeliefert wird.)
 
 ## Ausgabe verschönern
 
