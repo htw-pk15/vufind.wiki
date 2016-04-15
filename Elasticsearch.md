@@ -131,18 +131,19 @@ Quelle: https://www.elastic.co/guide/en/elasticsearch/reference/current/_introdu
 ### Exakte Suche nach bibliographicResource
 
 ```bash
-GET /testsb/person/_search
+curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/bibliographicResource/_search' -d '
 {
 "query": {
 "filtered": {
 "filter": {
 "bool": {
-  "must": {"term": {"_id": "http://data.swissbib.ch/person/c7a1a5c2-903c-3524-a839-4e87fccbd7f1"}}
+  "must": {"term": {"@id": "http://data.swissbib.ch/resource/091861764"}}
 }
 }
 }
 }
 }
+'
 ```
 
 ### Multisearch
