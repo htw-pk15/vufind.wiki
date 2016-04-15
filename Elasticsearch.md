@@ -128,6 +128,23 @@ Bedeutung:
 
 Quelle: https://www.elastic.co/guide/en/elasticsearch/reference/current/_introducing_the_query_language.html
 
+### Exakte Suche nach bibliographicResource
+
+```bash
+GET /testsb/person/_search
+{
+"query": {
+"filtered": {
+"filter": {
+"bool": {
+  "must": {"term": {"_id": "http://data.swissbib.ch/person/c7a1a5c2-903c-3524-a839-4e87fccbd7f1"}}
+}
+}
+}
+}
+}
+```
+
 ### Multisearch
 
 ```bash
