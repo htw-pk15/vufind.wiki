@@ -113,9 +113,9 @@ Quellen:
 ```bash
 curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_msearch' -d '
 {"index":"testsb","type":"person"}
-{"query":{"multi_match":{"fields":["@id"],"type":["cross_fields"],"operator":["and"],"query":"http:\/\/data.swissbib.ch\/person\/825b0ab5-c490-38e8-af50-4ed444e87b44"}}}
+{"query":{"multi_match":{"fields":["@id"],"type":["cross_fields"],"operator":["and"],"query":"http://data.swissbib.ch/person/825b0ab5-c490-38e8-af50-4ed444e87b44"}}}
 {"index":"testsb","type":"bibliographicResource"}
-{"query":{"multi_match":{"fields":["dct:contributor"],"type":["cross_fields"],"operator":["and"],"query":"http:\/\/data.swissbib.ch\/person\/825b0ab5-c490-38e8-af50-4ed444e87b44"}}}
+{"query":{"multi_match":{"fields":["dct:contributor"],"type":["cross_fields"],"operator":["and"],"query":"http://data.swissbib.ch/person/825b0ab5-c490-38e8-af50-4ed444e87b44"}}}
 '
 ```
 
