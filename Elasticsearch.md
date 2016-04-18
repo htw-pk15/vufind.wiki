@@ -129,6 +129,24 @@ Bedeutung:
 
 Quelle: https://www.elastic.co/guide/en/elasticsearch/reference/current/_introducing_the_query_language.html
 
+### Exakte Suche nach Autor
+
+```bash
+curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_search' -d '
+{
+"query": {
+"filtered": {
+"filter": {
+"bool": {
+  "must": {"term": {"@id": "http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff"}}
+}
+}
+}
+}
+}
+'
+```
+
 ### Exakte Suche nach bibliographicResource
 
 ```bash
