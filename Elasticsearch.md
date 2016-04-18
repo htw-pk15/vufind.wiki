@@ -116,7 +116,7 @@ Quellen:
 ### Beliebige Treffermenge
 
 ```bash
-curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_search' -d '
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/person/_search' -d '
 {
 "query": {"match_all": {}}, "size": 100, "from": 10
 }
@@ -132,7 +132,7 @@ Quelle: https://www.elastic.co/guide/en/elasticsearch/reference/current/_introdu
 ### Exakte Suche nach Autor
 
 ```bash
-curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_search' -d '
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/person/_search' -d '
 {
 "query": {
 "filtered": {
@@ -150,7 +150,7 @@ curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_search' -d '
 ### Exakte Suche nach bibliographicResource
 
 ```bash
-curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/bibliographicResource/_search' -d '
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/bibliographicResource/_search' -d '
 {
 "query": {
 "filtered": {
@@ -168,7 +168,7 @@ curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/bibliographicResource/_search' 
 ### Autor mit bestimmtem Feld suchen
 
 ```bash
-curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_search' -d '
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/person/_search' -d '
 {
 "query": {"match_all": {}}, "size": 10000, "from": 0
 }
@@ -183,7 +183,7 @@ Falls die Konsole anschliessend eingefärbt oder sonstwie kaputt ist, kann sie m
 ### Multisearch
 
 ```bash
-curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_msearch' -d '
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/person/_msearch' -d '
 {"index":"testsb","type":"person"}
 {"query":{"multi_match":{"fields":["@id"],"type":["cross_fields"],"operator":["and"],"query":"http://data.swissbib.ch/person/825b0ab5-c490-38e8-af50-4ed444e87b44"}}}
 {"index":"testsb","type":"bibliographicResource"}
