@@ -165,6 +165,21 @@ curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/bibliographicResource/_search' 
 '
 ```
 
+### Autor mit bestimmtem Feld suchen
+
+```bash
+curl -XGET 'sb-s6.swissbib.unibas.ch:8080/testsb/person/_search' -d '
+{
+"query": {"match_all": {}}, "size": 10000, "from": 0
+}
+' | ppj | grep -A50 -B200 'lsb:dbpNationalityAsLiteral'
+```
+
+Mittels `grep` wird nach dem gewünschten Feld gesucht. Es werden auch die 200 vorhergehenden Zeilen (**B**efore), sowie die 50 nachfolgenden Zeilen (**A**fter) ausgegeben. Die Resultate werden abgetrennt mittels einer Zeile mit Inhalt `--`.
+
+Falls die Konsole anschliessend eingefärbt oder sonstwie kaputt ist, kann sie mit `reset` zurückgesetzt werden.
+
+
 ### Multisearch
 
 ```bash
