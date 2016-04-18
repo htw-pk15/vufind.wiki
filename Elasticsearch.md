@@ -99,7 +99,8 @@ GET /testsb/person/_search
 
 ```bash
 sudo pip install colout
-alias ppj='python -m json.tool | native2ascii -encoding UTF-8 -reverse | colout -t json'
+echo "alias ppj='python -m json.tool | native2ascii -encoding UTF-8 -reverse | colout -t json'" >> ~/.bash_aliases
+source ~/.bash_aliases 
 ```
 
 Quellen:
