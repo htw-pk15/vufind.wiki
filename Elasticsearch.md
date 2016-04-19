@@ -198,10 +198,15 @@ Die Ausgabe kann verschönert dargestellt werden, indem folgendes an die curl-Ab
 
 `| ppj` (dessen Inhalt wir weiter oben definiert haben)
 
+## Beispiel-Autoren
 
-## Autoren mit vielen Infos
+### Autoren mit vielen Infos
 
 - http://data.swissbib.ch/person/4ca699c9-5d74-3a9b-a24d-9d295f34508e (Eric Khoo)
 - http://data.swissbib.ch/person/4ca6d8e1-694e-3fea-9cde-bc09a7b7f61c (Johan van der Zande)
 - http://data.swissbib.ch/person/51119347-fb51-37d9-ba90-af15b9b8aeff (Jakob Wassermann)
 - http://data.swissbib.ch/person/5b590f17-2263-309f-bf3a-6c21e1970ad9 (Juan Vecchi)
+
+### Autor mit Werk mit vielen Ko-Autoren und Name in foaf:name
+
+- http://data.swissbib.ch/person/514ac9b2-4204-3bd1-b7e1-bf6a58d81530 (Cucca)
