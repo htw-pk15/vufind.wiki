@@ -98,7 +98,7 @@ GET /testsb/person/_search
 ## Einmalige Vorbereitungsschritte
 
 ```bash
-sudo apt-get install 
+sudo apt-get install openjdk-8-jdk-headless
 sudo pip install colout
 echo "alias ppj='python -m json.tool | native2ascii -encoding UTF-8 -reverse | colout -t json'" >> ~/.bash_aliases
 source ~/.bash_aliases 
