@@ -16,7 +16,9 @@ Anschliessend kann dieses Repository (htw-pk15/vufind) geklont und konfiguriert 
 * In das Verzeichnis ~~`/httpd/local/util`~~ `/usr/local/vufind/httpd/util` wechseln und dort diesen Befehl ausführen (`php cssBuilder.php`)
 * `sudo chown -R user:user /usr/local/vufind/httpd` (ggf. Berechtigungen auf eigenen User legen – wird für PHPStorm benötigt)
 * Kopieren der Template-Datei `config.linked.template.ini` unter `/usr/local/vufind/httpd/local/config/vufind` (`sudo cp config.linked.template.ini config.ini`)  
-* Anpassen der `config.ini` (z.B. `sudo nano config.ini`); Abändern der Einträge `database` und `ils_encription_key`
+* Anpassen der `config.ini` (z.B. `sudo nano config.ini`):
+  * Abändern der Einträge `database` und `ils_encription_key`
+  * Auskommentieren der Zeile `redirectProtocolWrapper`
 * Anlegen der Datei `local/config/vufind/libadmin-groups.ini`
 * Neustart Apache (`sudo service apache2 restart`)
 
