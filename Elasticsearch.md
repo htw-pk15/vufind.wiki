@@ -91,6 +91,23 @@ GET /testsb/person/_search
 }
 ```
 
+### Suche nach mehreren Personen mit gegebenen IDs
+
+```
+GET /testsb/person/_search
+{
+  "query": {
+    "filtered": {
+      "filter": {
+        "in": {
+          "@id": ["http://data.swissbib.ch/person/825b0ab5-c490-38e8-af50-4ed444e87b44", "http://data.swissbib.ch/person/5b590f17-2263-309f-bf3a-6c21e1970ad9", "http://data.swissbib.ch/person/4ca6d8e1-694e-3fea-9cde-bc09a7b7f61c"]
+        }
+      }
+    }
+  }
+}
+```
+
 **Achtung:** Hier können dennoch mehrere Resultate zurückgeliefert werden, da die Kombination von Vor- und Nachname im Gegensatz zur Personen-ID selbst nicht eindeutig ist (z.B. könnten im Index mehere Autoren mit dem Namen Max Meier enthalten sein).
 
 # Abfragen mit curl machen
