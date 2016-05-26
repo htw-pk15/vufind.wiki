@@ -19,7 +19,7 @@ Anschliessend kann dieses Repository (htw-pk15/vufind) geklont und konfiguriert 
 * Anpassen der `config.ini` (z.B. `sudo nano config.ini`):
   * Abändern der Einträge `database` und `ils_encription_key`
   * Auskommentieren der Zeile `redirectProtocolWrapper`
-* Anlegen der Datei `local/config/vufind/libadmin-groups.ini`
+* Anlegen der Datei `local/config/vufind/libadmin-groups.ini` (Inhalt von einer bestehenden Installation übernehmen.)
 * Neustart Apache (`sudo service apache2 restart`)
 
 Wenn alles geklappt hat, sollte die neue Installation mit dem Hinweis „Testsystem“ dann wieder unter http://localhost/sbrd zugreifbar sein.
