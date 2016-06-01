@@ -109,6 +109,30 @@ GET /testsb/person/_search
 }
 ```
 
+### Suche nach Werken mit gegebener GND-ID (dct:subject)
+
+```
+GET testsb/bibliographicResource/_search
+{
+  "query": {
+    "filtered": {
+      "filter": {
+        "bool": {
+          "must": [
+            {
+              "terms": {
+                "dct:subject": ["http://d-nb.info/gnd/4037822-6"]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
+
+```
+
 # Abfragen mit curl machen
 
 ## Einmalige Vorbereitungsschritte
