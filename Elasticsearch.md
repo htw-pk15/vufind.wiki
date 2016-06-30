@@ -253,4 +253,4 @@ Die Ausgabe kann verschönert dargestellt werden, indem folgendes an die curl-Ab
 - http://data.swissbib.ch/person/514ac9b2-4204-3bd1-b7e1-bf6a58d81530 (Cucca)
 
 ### Autor mit hinterlegten Themen (Autor mit Werken, die Themen enthalten)
-- http://data.swissbib.ch/person/05908eeb-56e9-37ed-b58d-5732d6a4e42f (Shakespeare)
+- http://data.swissbib.ch/person/b0f9a499-7578-365d-b947-fb2f8c2ef042 (Shakespeare)
