@@ -19,6 +19,6 @@ Zusätzlich muss in der Datei local/config/vufind/config.ini der ```hosts[]=sb-s
     hosts[]=localhost:8080
     ;hosts[]=sb-s2.swissbib
 
-Kontrolle: Folgendes im Browser eingeben:
+Kontrolle: Zum Beispiel Folgendes im Browser eingeben:
 
-    http://localhost:5601/app/sense
+    http://localhost/sbrd/Exploration/AuthorDetails?lookfor=http://data.swissbib.ch/person/dd86c0ec-541c-3191-8021-d309420b6832&type=AuthorForId
