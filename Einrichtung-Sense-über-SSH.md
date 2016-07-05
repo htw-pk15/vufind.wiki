@@ -10,9 +10,14 @@ Mit root-Rechten einen Editor starten:
 
 Als **erste** aktive Zeile folgendes einfügen:
 
-    /usr/bin/autossh -i /root/.ssh/id_rsa -f -M 0 -o "ServerAliveInterval 10" -o "ServerAliveCountMax 2" -o "StrictHostKeyChecking=no" -N -n -L 5601:localhost:5601 swissbib@sb-s2.swissbib.unibas.ch &
+    /usr/bin/autossh -i /root/.ssh/id_rsa -f -M 0 -o "ServerAliveInterval 10" -o "ServerAliveCountMax 2" -o "StrictHostKeyChecking=no" -N -n -L 8080:sb-s2.swissbib.unibas.ch:8080 swissbib@sb-s2.swissbib.unibas.ch &
 
 Neustarten.
+
+Zusätzlich muss in der Datei local/config/vufind/config.ini der hosts[]=sb-s2.swissbib auskommentert werden und hosts[]=localhost:8080 hinzugefügt werden:
+
+    hosts[]=localhost:8080
+    ;hosts[]=sb-s2.swissbib
 
 Kontrolle: Folgendes im Browser eingeben:
 
