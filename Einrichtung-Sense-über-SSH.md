@@ -14,7 +14,7 @@ Als **erste** aktive Zeile folgendes einfügen:
 
 Neustarten.
 
-Zusätzlich muss in der Datei local/config/vufind/config.ini der hosts[]=sb-s2.swissbib auskommentert und hosts[]=localhost:8080 hinzugefügt werden:
+Zusätzlich muss in der Datei local/config/vufind/config.ini der ```hosts[]=sb-s2.swissbib``` auskommentert und ```hosts[]=localhost:8080``` hinzugefügt werden:
 
     hosts[]=localhost:8080
     ;hosts[]=sb-s2.swissbib
