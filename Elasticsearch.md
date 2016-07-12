@@ -170,7 +170,7 @@ Bedeutung:
 
 Quelle: https://www.elastic.co/guide/en/elasticsearch/reference/current/_introducing_the_query_language.html
 
-### Exakte Suche nach Autor
+### Exakte Suche nach Autor aufgrund ID
 
 ```bash
 curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/person/_search' -d '
@@ -188,7 +188,7 @@ curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/person/_search' -d '
 '
 ```
 
-### Exakte Suche nach bibliographicResource
+### Exakte Suche nach bibliographicResource aufgrund ID
 
 ```bash
 curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/bibliographicResource/_search' -d '
@@ -198,6 +198,24 @@ curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/bibliographicResource/_search' 
 "filter": {
 "bool": {
   "must": {"term": {"@id": "http://data.swissbib.ch/resource/091861764"}}
+}
+}
+}
+}
+}
+'
+```
+
+### Exakte Suche nach Subject aufgrund ID
+
+```bash
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_search' -d '
+{
+"query": {
+"filtered": {
+"filter": {
+"bool": {
+  "must": {"term": {"_id": "http://d-nb.info/gnd/4134999-4"}}
 }
 }
 }
