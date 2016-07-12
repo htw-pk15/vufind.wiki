@@ -224,6 +224,16 @@ curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_search' -d '
 '
 ```
 
+Bemerkung: Suchen nach `@id` funktioniert bei `gnd` nicht.
+
+### Exakte Suche nach Subject über beliebiges Feld
+
+```bash
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_search' -d '
+{"query":{"multi_match":{"fields":["@id"],"type":["cross_fields"],"operator":["and"],"query":"http://d-nb.info/gnd/4134999-4"}}}
+'
+```
+
 ### Autor mit bestimmtem Feld suchen
 
 ```bash
