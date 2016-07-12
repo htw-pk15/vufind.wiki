@@ -250,6 +250,16 @@ curl -XGET 'sb-s2.swissbib.unibas.ch:8080/testsb/person/_msearch' -d '
 '
 ```
 
+### Multisearch auf Subjects
+
+```bash
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_msearch' -d '
+{"index":"gnd","type":"DEFAULT"}
+{"query":{"multi_match":{"fields":["@id"],"type":["cross_fields"],"operator":["and"],"query":"http://d-nb.info/gnd/807915-8"}}}
+{"index":"gnd","type":"DEFAULT"}
+{"query":{"multi_match":{"fields":["@id"],"type":["cross_fields"],"operator":["and"],"query":"http://d-nb.info/gnd/4134999-4"}}}
+'
+```
 
 ## Ausgabe verschönern
 
