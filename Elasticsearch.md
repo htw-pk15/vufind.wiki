@@ -291,6 +291,8 @@ curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_search' -d '
 
 ### Anzahl Treffer zählen
 
+Der Unterschied besteht in der ersten Zeile (`_count` anstatt `_search`)
+
 ```bash
 curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_count' -d '
 {
@@ -306,6 +308,8 @@ curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_count' -d '
 }
 '
 ```
+
+Quelle: https://www.elastic.co/guide/en/elasticsearch/reference/current/search-count.html
 
 ## Ausgabe verschönern
 
