@@ -289,6 +289,24 @@ curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_search' -d '
 '
 ```
 
+### Anzahl Treffer zählen
+
+```bash
+curl -XGET 'sb-s2.swissbib.unibas.ch:8080/gnd/_count' -d '
+{
+"query": {
+"filtered": {
+"filter": {
+"in": {
+"_id": ["http://d-nb.info/gnd/807915-8", "http://d-nb.info/gnd/4134999-4", "http://d-nb.info/gnd/4134999-4"]
+}
+}
+}
+}
+}
+'
+```
+
 ## Ausgabe verschönern
 
 Die Ausgabe kann verschönert dargestellt werden, indem folgendes an die curl-Abfrage angehängt wird:
